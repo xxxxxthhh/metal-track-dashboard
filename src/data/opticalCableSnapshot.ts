@@ -21,7 +21,7 @@ export type OpticalStock = {
 }
 
 export const OPTICAL_CABLE_SNAPSHOT = {
-	generatedAt: '2026-12-07T14:07:46.119Z',
+	generatedAt: '2026-12-07T20:42:09.915Z',
 	quoteEpochSeconds: 1796631300,
 	currency: 'CNY',
 	dataSource: 'Tencent quote API (qt.gtimg.cn)',
@@ -307,7 +307,7 @@ export const OPTICAL_CABLE_SNAPSHOT = {
 		"returnYtd": -32.61,
 		"turnoverRate": 3.96,
 		"peTtm": 18.54,
-		"pb": 5.09,
+		"pb": 5.37,
 		"marketCap": 480156000000.00006,
 		"amount": 18290570000,
 		"thesis": "高端光模块份额高，景气延续时仍是核心资产。",
