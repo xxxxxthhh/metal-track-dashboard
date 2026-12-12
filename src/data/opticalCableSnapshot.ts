@@ -21,7 +21,7 @@ export type OpticalStock = {
 }
 
 export const OPTICAL_CABLE_SNAPSHOT = {
-	generatedAt: '2026-12-11T20:01:35.862Z',
+	generatedAt: '2026-12-12T00:23:42.660Z',
 	quoteEpochSeconds: 1796976893,
 	currency: 'CNY',
 	dataSource: 'Tencent quote API (qt.gtimg.cn)',
