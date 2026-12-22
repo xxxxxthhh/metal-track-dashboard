@@ -21,7 +21,7 @@ export type OpticalStock = {
 }
 
 export const OPTICAL_CABLE_SNAPSHOT = {
-	generatedAt: '2026-12-22T10:43:11.615Z',
+	generatedAt: '2026-12-22T14:55:32.064Z',
 	quoteEpochSeconds: 1797927299,
 	currency: 'CNY',
 	dataSource: 'Tencent quote API (qt.gtimg.cn)',
@@ -343,10 +343,10 @@ export const OPTICAL_CABLE_SNAPSHOT = {
 		"changePct": -10.15,
 		"return60d": -50.92,
 		"returnYtd": -4.83,
-		"turnoverRate": 5.17,
-		"peTtm": 56.74,
-		"pb": 22.72,
-		"marketCap": 149519000000,
+		"turnoverRate": 5.18,
+		"peTtm": 56.67,
+		"pb": 23.23,
+		"marketCap": 149356000000,
 		"amount": 8141240000,
 		"thesis": "平台化器件能力与客户结构优势，受益代际升级周期。",
 		"risk": "高估值+高预期组合下，短期波动可能显著放大。"
